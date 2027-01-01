@@ -1,0 +1,11 @@
+{
+  "name": "1942-force",
+  "version": "8.1.0",
+  "private": true,
+  "scripts": {
+    "test": "cd force && mkdir -p build && node packaging/test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

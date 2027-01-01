@@ -128,9 +128,9 @@ Elige Fácil, Normal, Difícil o Experto antes de despegar. Empiezas con cinco, 
 
 ## Descargas
 
-- [Instalador para Windows x64](https://raw.githubusercontent.com/cronos880-lang/Juego-street-fight/1942_Force/force/releases/1942-Force-Setup.exe). Instala en la cuenta actual y abre el juego local en una ventana de Edge. Si falta Edge, se intenta usar el navegador predeterminado. El instalador no lleva firma digital.
-- [APK para Android](https://raw.githubusercontent.com/cronos880-lang/Juego-street-fight/1942_Force/force/releases/1942-Force.apk). Android 8 o posterior con WebView actualizado. Aplicación firmada con certificado propio, distribuida fuera de Google Play. Funciona sin conexión.
-- [ZIP portátil](https://raw.githubusercontent.com/cronos880-lang/Juego-street-fight/1942_Force/force/releases/1942-Force-Portable.zip). Extrae todo y abre web/index.html en un navegador moderno.
+- [Instalador para Windows x64](https://raw.githubusercontent.com/cronos880-lang/Juego-1942-Force/main/force/releases/1942-Force-Setup.exe). Instala en la cuenta actual y abre el juego local en una ventana de Edge. Si falta Edge, se intenta usar el navegador predeterminado. El instalador no lleva firma digital.
+- [APK para Android](https://raw.githubusercontent.com/cronos880-lang/Juego-1942-Force/main/force/releases/1942-Force.apk). Android 8 o posterior con WebView actualizado. Aplicación firmada con certificado propio, distribuida fuera de Google Play. Funciona sin conexión.
+- [ZIP portátil](https://raw.githubusercontent.com/cronos880-lang/Juego-1942-Force/main/force/releases/1942-Force-Portable.zip). Extrae todo y abre web/index.html en un navegador moderno.
 - En Safari para iPhone, abre la web servida por HTTPS y usa Compartir → Añadir a pantalla de inicio. La caché sin conexión depende del navegador.
 
 ## Mandos
@@ -164,6 +164,6 @@ El juego está en `force/web`. Se puede servir por HTTPS como aplicación web in
 
 Desde `force/` se puede ejecutar `bash packaging/build.sh` con NSIS 3.11 y Python 3 para Windows y ZIP. Para Android, `bash packaging/android.sh` usa Java 21 y necesita las variables TOOLS (ruta absoluta a Android Build Tools 35), ANDROID_JAR (plataforma 35), ECJ (compilador Eclipse 3.38), KEYSTORE y FORCE_PASS. Las claves de firma se mantienen fuera del repositorio. Usa un certificado de firma propio para las compilaciones independientes.
 
-Tras instalar las dependencias del repositorio con npm ci, ejecuta `node packaging/test.cjs` desde `force/` con Chromium de Playwright o CHROMIUM_PATH. Las pruebas automatizadas simulan controles, progresión, derrota, desbloqueos y recarga sin conexión. Se prueba la derrota de cada jefe con el cañón y sin bombas. Las pruebas de transición fuerzan la derrota tras comprobar su aparición.
+Tras instalar las dependencias del repositorio con npm ci, ejecuta `npm test` con Chromium de Playwright o CHROMIUM_PATH. Las pruebas automatizadas simulan controles, progresión, derrota, desbloqueos y recarga sin conexión. Se prueba la derrota de cada jefe con el cañón y sin bombas. Las pruebas de transición fuerzan la derrota tras comprobar su aparición.
 
-La rama [main](https://github.com/cronos880-lang/Juego-street-fight/tree/main) conserva Duelo al ocaso.
+El juego de lucha Duelo al ocaso tiene su propio repositorio, [Juego-street-fight](https://github.com/cronos880-lang/Juego-street-fight).
